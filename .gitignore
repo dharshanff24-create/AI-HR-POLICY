@@ -1,0 +1,22 @@
+# Python & Virtual Environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing & Caches
+.pytest_cache/
+.coverage
+
+# Downloaded NLTK Corpora (re-downloaded via ensure_nltk_data)
+nltk_data/
+
+# User Uploaded Files
+data/uploads/*
+!data/uploads/.gitkeep
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/

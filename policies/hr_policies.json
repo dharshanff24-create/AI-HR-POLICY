@@ -1,0 +1,408 @@
+{
+  "metadata": {
+    "project": "AI HR Policy Assistant",
+    "task_id": "AI-RH-010",
+    "disclaimer": "Sample internship policy data for Data Alcott Systems AI & Data Science internship (Task ID: AI-RH-010). Not verified real-world company policies.",
+    "version": "1.0.0"
+  },
+  "policies": [
+    {
+      "id": "leave_overview",
+      "category": "Leave Policy",
+      "intent": "leave_policy",
+      "title": "Annual Leave Entitlement Overview",
+      "title_ta": "வருடாந்திர விடுப்பு உரிமை கண்ணோட்டம்",
+      "sample_questions": [
+        "How many leaves do I get?",
+        "Tell me about annual leave",
+        "What is the overall leave policy?",
+        "How many total holidays or leaves are available per year?",
+        "Explain all types of leaves I can take"
+      ],
+      "answer": "Under our sample internship HR policy, full-time employees are entitled to: Casual Leave (12 days/year), Sick Leave (10 days/year), and Earned Leave (15 days/year). Additionally, eligible employees may avail Maternity Leave (180 days) and Paternity Leave (15 days).",
+      "answer_ta": "எங்கள் மாதிரி பயிற்சி HR கொள்கையின் கீழ், முழு நேர ஊழியர்களுக்கு: சாதாரண விடுப்பு (ஆண்டுக்கு 12 நாட்கள்), மருத்துவ விடுப்பு (ஆண்டுக்கு 10 நாட்கள்), மற்றும் ஈட்டிய விடுப்பு (ஆண்டுக்கு 15 நாட்கள்) வழங்கப்படுகிறது. மேலும் தகுதியான ஊழியர்கள் மகப்பேறு விடுப்பு (180 நாட்கள்) மற்றும் தந்தைவழி விடுப்பு (15 நாட்கள்) பெறலாம்.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "leave_casual",
+      "category": "Leave Policy",
+      "intent": "leave_policy",
+      "title": "Casual Leave Policy",
+      "title_ta": "சாதாரண விடுப்பு கொள்கை",
+      "sample_questions": [
+        "How many casual leaves do I get?",
+        "What is the casual leave allowance?",
+        "Can I take casual leave for personal work?",
+        "Rules for CL or casual leave"
+      ],
+      "answer": "Employees are entitled to 12 days of Casual Leave per year for personal errands, urgent matters, or short breaks. Casual leave should be applied for in advance whenever possible through the HR portal.",
+      "answer_ta": "தனிப்பட்ட வேலைகள், அவசர காரணங்கள் அல்லது குறுகிய ஓய்வுக்காக ஊழியர்களுக்கு ஆண்டுக்கு 12 நாட்கள் சாதாரண விடுப்பு (Casual Leave) வழங்கப்படுகிறது. முடிந்தவரை HR போர்டல் மூலம் முன்கூட்டியே விண்ணப்பிக்க வேண்டும்.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "leave_sick",
+      "category": "Leave Policy",
+      "intent": "leave_policy",
+      "title": "Sick Leave Policy",
+      "title_ta": "மருத்துவ விடுப்பு கொள்கை",
+      "sample_questions": [
+        "What is my sick leave allowance?",
+        "How many sick leaves are allowed per year?",
+        "I am unwell, how do I take medical leave?",
+        "Do I need a medical certificate for sick leave?"
+      ],
+      "answer": "Employees receive 10 days of Sick Leave per year for illness, medical appointments, or recovery. Please notify your reporting manager as early as possible on the day of absence. Extended absences may require a medical certificate.",
+      "answer_ta": "உடல்நலக்குறைவு, மருத்துவ ஆலோசனை அல்லது ஓய்வுக்காக ஊழியர்களுக்கு ஆண்டுக்கு 10 நாட்கள் மருத்துவ விடுப்பு (Sick Leave) வழங்கப்படுகிறது. விடுப்பு எடுக்கும் நாளில் கூடிய விரைவில் உங்கள் மேலாளருக்கு தெரிவிக்கவும். நீண்ட விடுப்புகளுக்கு மருத்துவ சான்றிதழ் தேவைப்படலாம்.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "leave_earned",
+      "category": "Leave Policy",
+      "intent": "leave_policy",
+      "title": "Earned Leave Policy",
+      "title_ta": "ஈட்டிய விடுப்பு கொள்கை",
+      "sample_questions": [
+        "How many earned leaves do I get?",
+        "Tell me about privilege leave or earned leave",
+        "What is the annual earned leave entitlement?",
+        "How does earned leave accrue?"
+      ],
+      "answer": "Employees are entitled to 15 days of Earned Leave per year for planned vacations and extended time off. Earned leave should be planned and submitted for manager approval ahead of your travel or break.",
+      "answer_ta": "திட்டமிட்ட விடுமுறைகள் மற்றும் நீண்ட ஓய்வுக்காக ஊழியர்களுக்கு ஆண்டுக்கு 15 நாட்கள் ஈட்டிய விடுப்பு (Earned Leave) வழங்கப்படுகிறது. பயணத்திற்கு முன்பே மேலாளரின் ஒப்புதலுக்காக விண்ணப்பிக்க வேண்டும்.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "leave_maternity",
+      "category": "Leave Policy",
+      "intent": "leave_policy",
+      "title": "Maternity Leave Policy",
+      "title_ta": "மகப்பேறு விடுப்பு கொள்கை",
+      "sample_questions": [
+        "How many days is maternity leave?",
+        "Tell me about maternity leave policy",
+        "What is the pregnancy leave duration?",
+        "Maternity benefits and leave days"
+      ],
+      "answer": "Eligible female employees are entitled to 180 days of Maternity Leave. Please coordinate with HR and your reporting manager in advance to plan your leave schedule and handover.",
+      "answer_ta": "தகுதியுள்ள பெண் ஊழியர்களுக்கு 180 நாட்கள் மகப்பேறு விடுப்பு (Maternity Leave) வழங்கப்படுகிறது. உங்கள் விடுப்பு அட்டவணை மற்றும் பணி ஒப்படைப்பைத் திட்டமிட HR மற்றும் மேலாளருடன் முன்கூட்டியே ஒருங்கிணைக்கவும்.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "leave_paternity",
+      "category": "Leave Policy",
+      "intent": "leave_policy",
+      "title": "Paternity Leave Policy",
+      "title_ta": "தந்தைவழி விடுப்பு கொள்கை",
+      "sample_questions": [
+        "How many days is paternity leave?",
+        "Do fathers get paternity leave?",
+        "Tell me about paternity leave entitlement",
+        "New father leave days"
+      ],
+      "answer": "Eligible employees are entitled to 15 days of Paternity Leave to support their family following the birth or adoption of a child. Submit your request through the HR portal with manager notification.",
+      "answer_ta": "குழந்தை பிறப்பு அல்லது தத்தெடுப்பைத் தொடர்ந்து குடும்பத்தை ஆதரிக்க தகுதியுள்ள ஊழியர்களுக்கு 15 நாட்கள் தந்தைவழி விடுப்பு (Paternity Leave) வழங்கப்படுகிறது. மேலாளருக்கு அறிவித்து HR போர்டல் மூலம் விண்ணப்பிக்கவும்.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "leave_application",
+      "category": "Leave Policy",
+      "intent": "leave_policy",
+      "title": "Leave Application Process",
+      "title_ta": "விடுப்பு விண்ணப்ப செயல்முறை",
+      "sample_questions": [
+        "How do I apply for leave?",
+        "What is the leave application process?",
+        "Steps to request time off",
+        "Who approves my leave request?"
+      ],
+      "answer": "To apply for leave: 1) Log in to the HR self-service portal, 2) Select the leave type and dates, 3) Add a brief reason and submit for your reporting manager's approval. Planned leaves should be requested in advance; emergency sick or casual leaves should be communicated promptly.",
+      "answer_ta": "விடுப்புக்கு விண்ணப்பிக்க: 1) HR சுய-சேவை போர்டலில் உள்நுழையவும், 2) விடுப்பு வகை மற்றும் தேதிகளைத் தேர்ந்தெடுக்கவும், 3) சுருக்கமான காரணத்தைக் குறிப்பிட்டு உங்கள் மேலாளரின் ஒப்புதலுக்கு சமர்ப்பிக்கவும்.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "leave_encashment",
+      "category": "Leave Policy",
+      "intent": "leave_policy",
+      "title": "Leave Encashment Policy",
+      "title_ta": "விடுப்பு பணமாக்கல் கொள்கை",
+      "sample_questions": [
+        "Can I encash my unused leaves?",
+        "Tell me about leave encashment",
+        "What happens to unused earned leave?",
+        "Is leave encashment allowed?"
+      ],
+      "answer": "Unused Earned Leave may be eligible for leave encashment as per annual HR guidelines or at the time of separation, subject to policy limits and HR approval. Casual Leave and Sick Leave are generally not encashable.",
+      "answer_ta": "பயன்படுத்தப்படாத ஈட்டிய விடுப்பு (Earned Leave), வருடாந்திர HR வழிகாட்டுதல்களின்படி அல்லது பணியிலிருந்து விலகும்போது HR ஒப்புதலுக்கு உட்பட்டு பணமாக்கப்படலாம். சாதாரண மற்றும் மருத்துவ விடுப்புகள் பொதுவாக பணமாக்கப்படாது.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "working_hours_schedule",
+      "category": "Working Hours",
+      "intent": "working_hours",
+      "title": "Standard Working Hours & Lunch Break",
+      "title_ta": "வழக்கமான பணி நேரம் மற்றும் மதிய உணவு இடைவேளை",
+      "sample_questions": [
+        "What are the office working hours?",
+        "When is lunch break?",
+        "How many hours do we work per week?",
+        "What is the Monday to Friday schedule?",
+        "Office timings and total weekly hours"
+      ],
+      "answer": "Standard working days are Monday to Friday from 9:00 AM to 6:00 PM, including a 1-hour lunch break from 1:00 PM to 2:00 PM, totaling 40 working hours per week.",
+      "answer_ta": "வழக்கமான பணி நாட்கள் திங்கள் முதல் வெள்ளி வரை காலை 9:00 மணி முதல் மாலை 6:00 மணி வரை ஆகும். மதியம் 1:00 மணி முதல் 2:00 மணி வரை 1 மணி நேர மதிய உணவு இடைவேளை உண்டு. மொத்தம் வாரத்திற்கு 40 மணி நேரம்.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "working_hours_flexible",
+      "category": "Working Hours",
+      "intent": "working_hours",
+      "title": "Flexible Starting Time",
+      "title_ta": "நெகிழ்வான தொடக்க நேரம்",
+      "sample_questions": [
+        "Do we have flexible working hours?",
+        "What is the flexible starting time?",
+        "Can I start work at 8 AM or 10 AM?",
+        "Are office timings flexible?"
+      ],
+      "answer": "Yes, employees have a flexible starting window between 8:00 AM and 10:00 AM, provided they complete their daily working hours (8 productive hours plus lunch break) and remain available during core team hours.",
+      "answer_ta": "ஆம், ஊழியர்கள் காலை 8:00 மணி முதல் 10:00 மணிக்குள் நெகிழ்வான நேரத்தில் பணியைத் தொடங்கலாம். தினசரி பணி நேரத்தை (8 மணி நேரம் + மதிய உணவு இடைவேளை) நிறைவு செய்து முக்கிய குழு நேரங்களில் கிடைக்க வேண்டும்.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "working_hours_wfh",
+      "category": "Working Hours",
+      "intent": "working_hours",
+      "title": "Work From Home (WFH) Policy",
+      "title_ta": "வீட்டிலிருந்து பணிபுரியும் (WFH) கொள்கை",
+      "sample_questions": [
+        "Can I work from home?",
+        "How many WFH days are allowed per week?",
+        "What is the remote work or hybrid policy?",
+        "Do I need approval for work from home?"
+      ],
+      "answer": "Employees may Work From Home (WFH) up to 2 days per week with prior manager approval. Employees working remotely must remain reachable on team communication channels during working hours.",
+      "answer_ta": "மேலாளரின் முன் ஒப்புதலுடன் ஊழியர்கள் வாரத்திற்கு 2 நாட்கள் வரை வீட்டிலிருந்து பணிபுரியலாம் (WFH). தொலைதூரத்தில் பணிபுரியும் போது பணி நேரத்தில் குழு தொடர்பு வழிகளில் தொடர்பு கொள்ளக்கூடியதாக இருக்க வேண்டும்.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "working_hours_overtime",
+      "category": "Working Hours",
+      "intent": "working_hours",
+      "title": "Overtime and Compensatory Off",
+      "title_ta": "கூடுதல் பணி நேரம் மற்றும் ஈடுசெய் விடுப்பு",
+      "sample_questions": [
+        "What is the overtime policy?",
+        "How do I get compensatory off or comp off?",
+        "What happens if I work on a weekend or holiday?",
+        "Overtime rules and comp-off"
+      ],
+      "answer": "Pre-approved work performed beyond standard hours on weekends or public holidays may qualify for Compensatory Off (Comp-Off) or overtime compensation as per manager and HR approval. Log your extra hours promptly in the attendance system.",
+      "answer_ta": "வார இறுதி நாட்கள் அல்லது பொது விடுமுறை நாட்களில் முன் ஒப்புதலுடன் கூடுதல் நேரம் பணிபுரிந்தால், மேலாளர் மற்றும் HR ஒப்புதலின் பேரில் ஈடுசெய் விடுப்பு (Comp-Off) அல்லது கூடுதல் ஊதியத்திற்கு தகுதி பெறலாம்.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "conduct_behavior_ethics",
+      "category": "Code of Conduct",
+      "intent": "code_of_conduct",
+      "title": "Professional Behavior & Workplace Ethics",
+      "title_ta": "தொழில்முறை நடத்தை மற்றும் பணியிட நெறிமுறைகள்",
+      "sample_questions": [
+        "What is the code of conduct?",
+        "Tell me about workplace ethics and professional behavior",
+        "What standards of behavior are expected?",
+        "Company ethics and integrity policy"
+      ],
+      "answer": "All employees are expected to uphold high standards of professional behavior, integrity, honesty, and mutual respect. Workplace ethics require avoiding conflicts of interest, respecting company resources, and following applicable laws and internal guidelines.",
+      "answer_ta": "அனைத்து ஊழியர்களும் தொழில்முறை நடத்தை, நேர்மை, நம்பகத்தன்மை மற்றும் பரஸ்பர மரியாதையின் உயர் தரங்களைக் கடைப்பிடிக்க வேண்டும். நலன் முரண்பாடுகளைத் தவிர்த்து நிறுவன வளங்களை மதிக்க வேண்டும்.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "conduct_confidentiality",
+      "category": "Code of Conduct",
+      "intent": "code_of_conduct",
+      "title": "Confidentiality Policy",
+      "title_ta": "ரகசியத்தன்மை கொள்கை",
+      "sample_questions": [
+        "What is the confidentiality policy?",
+        "How should I handle company or client data?",
+        "NDA and information security rules",
+        "Can I share internal documents outside?"
+      ],
+      "answer": "Employees must protect confidential company, client, and employee data at all times. Proprietary information, source code, and internal documents must not be shared with unauthorized third parties during or after employment.",
+      "answer_ta": "ஊழியர்கள் நிறுவனம், வாடிக்கையாளர் மற்றும் சக ஊழியர்களின் ரகசியத் தகவல்களை எப்போதும் பாதுகாக்க வேண்டும். உள் ஆவணங்கள் மற்றும் தரவுகளை அங்கீகரிக்கப்படாத நபர்களுடன் பகிரக்கூடாது.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "conduct_discrimination_harassment",
+      "category": "Code of Conduct",
+      "intent": "code_of_conduct",
+      "title": "Anti-Discrimination & Anti-Harassment Policy",
+      "title_ta": "பாகுபாடு மற்றும் துன்புறுத்தல் எதிர்ப்பு கொள்கை",
+      "sample_questions": [
+        "What is the anti-harassment policy?",
+        "Tell me about anti-discrimination rules",
+        "Zero tolerance for harassment or bullying",
+        "Equal opportunity and respectful workplace"
+      ],
+      "answer": "The organization maintains a strict zero-tolerance policy toward discrimination and harassment of any kind—including based on gender, age, religion, race, disability, or background. Any violation should be reported immediately to HR or the Internal Committee.",
+      "answer_ta": "பாலினம், வயது, மதம், இனம், மாற்றுத்திறன் அல்லது பின்னணி அடிப்படையிலான எந்தவொரு பாகுபாடு மற்றும் துன்புறுத்தலுக்கும் நிறுவனத்தில் பூஜ்ஜிய சகிப்புத்தன்மை கொள்கை உள்ளது. எந்தவொரு மீறலையும் உடனடியாக HR-க்கு தெரிவிக்க வேண்டும்.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "conduct_dress_code",
+      "category": "Code of Conduct",
+      "intent": "code_of_conduct",
+      "title": "Workplace Dress Code",
+      "title_ta": "பணியிட ஆடை விதிமுறை",
+      "sample_questions": [
+        "What is the dress code?",
+        "Can I wear casual clothes to office?",
+        "What should I wear for client meetings?",
+        "Office attire guidelines"
+      ],
+      "answer": "Employees should maintain a neat, clean, and professional appearance. Smart casual or business casual attire is acceptable on regular office days, while business formal attire is recommended for client meetings and official events.",
+      "answer_ta": "ஊழியர்கள் நேர்த்தியான மற்றும் தொழில்முறை தோற்றத்தை பராமரிக்க வேண்டும். வழக்கமான நாட்களில் ஸ்மார்ட் கேஷுவல் ஆடைகள் அணியலாம்; வாடிக்கையாளர் சந்திப்புகள் மற்றும் முக்கிய நிகழ்வுகளுக்கு ஃபார்மல் ஆடைகள் பரிந்துரைக்கப்படுகின்றன.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "benefits_insurance",
+      "category": "Benefits and Compensation",
+      "intent": "benefits_compensation",
+      "title": "Insurance Benefits (Health, Accident, Life)",
+      "title_ta": "காப்பீட்டு நன்மைகள் (மருத்துவம், விபத்து, ஆயுள்)",
+      "sample_questions": [
+        "What insurance benefits do employees get?",
+        "Tell me about health insurance coverage",
+        "Do we have personal accident or life insurance?",
+        "Medical and life insurance policy"
+      ],
+      "answer": "Employees are covered under comprehensive insurance benefits including Group Health Insurance, Personal Accident Insurance, and Group Term Life Insurance. Coverage details and dependent enrollment options are available through the HR benefits portal.",
+      "answer_ta": "ஊழியர்களுக்கு குழு மருத்துவக் காப்பீடு (Health Insurance), தனிநபர் விபத்துக் காப்பீடு (Personal Accident Insurance) மற்றும் குழு ஆயுள் காப்பீடு (Life Insurance) ஆகியவை வழங்கப்படுகின்றன.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "benefits_retirement",
+      "category": "Benefits and Compensation",
+      "intent": "benefits_compensation",
+      "title": "Provident Fund (PF), Gratuity & NPS",
+      "title_ta": "வருங்கால வைப்பு நிதி (PF), பணிக்கொடை மற்றும் NPS",
+      "sample_questions": [
+        "Tell me about Provident Fund and Gratuity",
+        "Does the company offer NPS?",
+        "What are the retirement and savings benefits?",
+        "EPF, Gratuity, and National Pension System details"
+      ],
+      "answer": "Long-term financial and retirement benefits include Employee Provident Fund (PF) contributions as per statutory norms, Gratuity upon meeting eligible tenure requirements, and optional National Pension System (NPS) enrollment.",
+      "answer_ta": "நீண்ட கால நிதி நன்மைகளில் சட்ட விதிகளின்படி ஊழியர் வருங்கால வைப்பு நிதி (PF), தகுதியான பணிக்காலத்திற்குப் பிறகு பணிக்கொடை (Gratuity) மற்றும் விருப்பத்தேர்வாக தேசிய ஓய்வூதியத் திட்டம் (NPS) ஆகியவை அடங்கும்.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "benefits_other",
+      "category": "Benefits and Compensation",
+      "intent": "benefits_compensation",
+      "title": "Other Employee Benefits",
+      "title_ta": "பிற ஊழியர் நன்மைகள்",
+      "sample_questions": [
+        "What other employee benefits are offered?",
+        "Are there wellness, learning, or meal perks?",
+        "Tell me about extra perks and compensation benefits"
+      ],
+      "answer": "In addition to insurance and retirement plans, employees may access wellness support, learning & skill development allowances, flexible hybrid work, and festival or recognition perks as announced by HR.",
+      "answer_ta": "காப்பீடு மற்றும் ஓய்வூதியத் திட்டங்களுடன், நலவாழ்வு ஆதரவு, கற்றல் மற்றும் திறன் மேம்பாட்டு உதவிகள் மற்றும் அங்கீகார சலுகைகள் போன்ற பிற ஊழியர் நன்மைகளும் வழங்கப்படுகின்றன.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "grievance_process",
+      "category": "Grievance Redressal",
+      "intent": "grievance_redressal",
+      "title": "Grievance Redressal: Informal & Formal Process",
+      "title_ta": "குறை தீர்க்கும் செயல்முறை (முறைசாரா & முறைசார்)",
+      "sample_questions": [
+        "How do I file a complaint or grievance?",
+        "What is the grievance redressal process?",
+        "Can I resolve an issue informally first?",
+        "How do I submit a formal HR complaint?"
+      ],
+      "answer": "Employees can first seek Informal Resolution by discussing concerns directly with their manager or an HR representative. If unresolved or sensitive, a Formal Complaint can be submitted in writing to HR or the Grievance Redressal Committee.",
+      "answer_ta": "ஊழியர்கள் முதலில் தங்கள் மேலாளர் அல்லது HR பிரதிநிதியுடன் நேரடியாகப் பேசி முறைசாரா தீர்வை (Informal Resolution) நாடலாம். தீர்வு கிடைக்கவில்லை எனில் எழுத்துப்பூர்வமாக முறைசார் புகார் (Formal Complaint) அளிக்கலாம்.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "grievance_investigation_appeal",
+      "category": "Grievance Redressal",
+      "intent": "grievance_redressal",
+      "title": "HR Investigation, Resolution, Appeal & Confidentiality",
+      "title_ta": "HR விசாரணை, தீர்வு, மேல்முறையீடு மற்றும் ரகசியத்தன்மை",
+      "sample_questions": [
+        "How does HR investigate a complaint?",
+        "Can I appeal a grievance decision?",
+        "Is the grievance process confidential?",
+        "What happens after I file a formal complaint?"
+      ],
+      "answer": "Upon receiving a formal complaint, HR conducts a fair, impartial investigation while maintaining strict confidentiality and non-retaliation. A written resolution is communicated to the concerned parties. If unsatisfied, employees may submit an Appeal to senior HR leadership within the specified review window.",
+      "answer_ta": "முறைசார் புகார் பெறப்பட்டவுடன், கடுமையான ரகசியத்தன்மையுடன் HR நியாயமான விசாரணை நடத்தி எழுத்துப்பூர்வ தீர்வை வழங்கும். தீர்வில் திருப்தி இல்லையெனில் உயர் HR தலைமையிடம் மேல்முறையீடு (Appeal) செய்யலாம்.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "performance_cycles",
+      "category": "Performance Review",
+      "intent": "performance_review",
+      "title": "Mid-Year & Annual Performance Reviews",
+      "title_ta": "அரையாண்டு மற்றும் வருடாந்திர செயல்திறன் மதிப்பாய்வு",
+      "sample_questions": [
+        "When are performance reviews conducted?",
+        "Tell me about mid-year and annual reviews",
+        "How does the appraisal cycle work?",
+        "What happens during performance evaluation?"
+      ],
+      "answer": "Performance evaluations occur twice a year: a Mid-Year Review focused on progress check-ins and goal alignment, and an Annual Review assessing overall achievements, competencies, and development areas.",
+      "answer_ta": "செயல்திறன் மதிப்பாய்வு ஆண்டுக்கு இருமுறை நடைபெறுகிறது: இலக்கு முன்னேற்றத்தை சரிபார்க்கும் அரையாண்டு மதிப்பாய்வு (Mid-Year Review) மற்றும் ஒட்டுமொத்த சாதனைகளை மதிப்பிடும் வருடாந்திர மதிப்பாய்வு (Annual Review).",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "performance_rating_promotion",
+      "category": "Performance Review",
+      "intent": "performance_review",
+      "title": "Performance Ratings, Promotion Criteria & Salary Revision",
+      "title_ta": "செயல்திறன் மதிப்பீடு, பதவி உயர்வு மற்றும் சம்பள உயர்வு",
+      "sample_questions": [
+        "How do performance ratings work?",
+        "What are the promotion criteria?",
+        "When does salary revision happen?",
+        "How are appraisals linked to increment and promotion?"
+      ],
+      "answer": "Employees receive structured performance ratings based on goal completion and role competencies. Promotion criteria consider sustained high performance, leadership readiness, and role availability. Annual salary revisions are aligned with performance ratings and company guidelines.",
+      "answer_ta": "இலக்கு நிறைவு மற்றும் திறன்களின் அடிப்படையில் செயல்திறன் மதிப்பீடுகள் வழங்கப்படுகின்றன. தொடர்ச்சியான உயர் செயல்திறன் மற்றும் தகுதியின் அடிப்படையில் பதவி உயர்வும், வருடாந்திர செயல்திறன் அடிப்படையில் சம்பள உயர்வும் (Salary Revision) வழங்கப்படும்.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "faq_general",
+      "category": "General FAQ",
+      "intent": "general_faq",
+      "title": "General HR Assistant Help & FAQs",
+      "title_ta": "பொதுவான HR உதவியாளர் தகவல்கள்",
+      "sample_questions": [
+        "What can you help me with?",
+        "Help",
+        "List topics you know",
+        "What HR policies are covered?"
+      ],
+      "answer": "I am the AI HR Policy Assistant (Sample Internship Policy Data). I can answer questions on: Leave Policy, Working Hours, Code of Conduct, Benefits & Compensation, Grievance Redressal, and Performance Reviews. Try asking 'How many casual leaves do I get?' or 'What is the WFH policy?'.",
+      "answer_ta": "நான் AI HR கொள்கை உதவியாளர் (மாதிரி பயிற்சி கொள்கை தரவு). விடுப்புக் கொள்கை, பணி நேரம், நடத்தை விதிகள், நன்மைகள் & இழப்பீடு, குறை தீர்ப்பு மற்றும் செயல்திறன் மதிப்பாய்வு குறித்த கேள்விகளுக்கு நான் பதிலளிக்க முடியும்.",
+      "source": "sample_internship_policy"
+    },
+    {
+      "id": "custom_bd13ee11",
+      "category": "Leave Policy",
+      "intent": "leave_policy",
+      "title": "FEVER",
+      "title_ta": "",
+      "sample_questions": [
+        "2"
+      ],
+      "answer": "I SUFFERED FROM FEVER CONSIDER MY LEAVE TO TAKE REST",
+      "answer_ta": "",
+      "source": "custom_admin_policy"
+    }
+  ]
+}

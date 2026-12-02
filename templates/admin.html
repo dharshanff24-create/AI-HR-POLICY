@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Analytics | AI HR Policy Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body data-page="admin">
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-logo">HR</div>
+        <div class="brand-text">
+          <h1>AI HR Assistant</h1>
+          <span>Task ID: AI-RH-010</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="/" class="nav-link">
+          <span>💬</span> <span>HR Chatbot</span>
+        </a>
+        <a href="/dashboard" class="nav-link">
+          <span>📚</span> <span>Policy Hub & Upload</span>
+        </a>
+        <a href="/admin" class="nav-link active">
+          <span>📊</span> <span>Admin Analytics</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer" style="margin-top: auto;">
+        <div class="badge-sample">
+          <span>⚠️</span>
+          <span>Analytics powered by JSON logs in data/chat_logs.json & data/feedback.json.</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+          <div class="topbar-title">
+            <h2>Admin Analytics Dashboard</h2>
+            <p>Real-time query metrics, intent distribution, feedback & interaction logs</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button type="button" class="btn-outline" id="refreshAnalyticsBtn">🔄 Refresh</button>
+          <a href="/" class="btn-primary">Open Chatbot</a>
+        </div>
+      </header>
+
+      <div class="page-scroll">
+        <div class="page-container">
+          <!-- KPI Row -->
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <div class="kpi-label">Total Queries</div>
+              <div class="kpi-value" id="kpiTotalQueries">0</div>
+              <div class="kpi-sub">Processed via NLP pipeline</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Total Conversations</div>
+              <div class="kpi-value" id="kpiTotalConversations">0</div>
+              <div class="kpi-sub">Unique chat sessions</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Avg Cosine Similarity</div>
+              <div class="kpi-value" id="kpiAvgSimilarity">0.00</div>
+              <div class="kpi-sub">TF-IDF retrieval confidence</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Helpful Feedback</div>
+              <div class="kpi-value" id="kpiSatisfaction">0%</div>
+              <div class="kpi-sub" id="kpiFeedbackCounts">0 helpful / 0 not helpful</div>
+            </div>
+          </div>
+
+          <!-- Charts / Distributions -->
+          <div class="two-col-grid">
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Most Frequently Requested Policies</h3>
+              </div>
+              <div id="topPoliciesList">
+                <p style="font-size: 0.85rem; color: var(--slate-500);">No queries logged yet.</p>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Intent Classification Statistics</h3>
+              </div>
+              <div id="intentStatsList">
+                <p style="font-size: 0.85rem; color: var(--slate-500);">No intent data logged yet.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Recent Interactions Table -->
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title">Recent Chatbot Interactions</h3>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Time</th>
+                    <th>User Query</th>
+                    <th>Intent</th>
+                    <th>Matched Policy</th>
+                    <th>Similarity</th>
+                    <th>Feedback</th>
+                  </tr>
+                </thead>
+                <tbody id="recentInteractionsBody">
+                  <tr>
+                    <td colspan="6" style="color: var(--slate-500);">No interactions recorded yet.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

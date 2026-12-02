@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Policy Hub & Upload | AI HR Policy Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body data-page="dashboard">
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-logo">HR</div>
+        <div class="brand-text">
+          <h1>AI HR Assistant</h1>
+          <span>Task ID: AI-RH-010</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="/" class="nav-link">
+          <span>💬</span> <span>HR Chatbot</span>
+        </a>
+        <a href="/dashboard" class="nav-link active">
+          <span>📚</span> <span>Policy Hub & Upload</span>
+        </a>
+        <a href="/admin" class="nav-link">
+          <span>📊</span> <span>Admin Analytics</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer" style="margin-top: auto;">
+        <div class="badge-sample">
+          <span>⚠️</span>
+          <span>Sample internship policy data only. Uploaded docs are tagged unverified.</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+          <div class="topbar-title">
+            <h2>Policy Management & Document Upload</h2>
+            <p>Manage JSON HR policies and upload TXT/PDF reference documents</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <a href="/" class="btn-primary">Back to Chatbot</a>
+        </div>
+      </header>
+
+      <div class="page-scroll">
+        <div class="page-container">
+          <!-- Upload & Add Policy Row -->
+          <div class="two-col-grid">
+            <!-- Document Upload Card -->
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Upload HR Document (TXT / PDF)</h3>
+              </div>
+              <p style="font-size: 0.82rem; color: var(--slate-600); margin-bottom: 12px;">
+                Extracted text is indexed into the TF-IDF retriever for Q&amp;A and labeled as unverified external content.
+              </p>
+              <form id="uploadForm">
+                <div class="form-group">
+                  <label for="docFile">Select TXT or PDF file (max 5 MB)</label>
+                  <input type="file" id="docFile" name="file" accept=".txt,.pdf" class="form-control" required>
+                </div>
+                <button type="submit" class="btn-primary" id="uploadBtn">Upload & Index Document</button>
+              </form>
+              <div id="uploadStatus" style="margin-top: 10px; font-size: 0.82rem;"></div>
+
+              <div style="margin-top: 18px;">
+                <h4 style="font-size: 0.85rem; margin-bottom: 8px; color: var(--slate-700);">Uploaded Documents</h4>
+                <div id="uploadedDocsList" style="display: flex; flex-direction: column; gap: 8px;"></div>
+              </div>
+            </div>
+
+            <!-- Add Policy Card -->
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Add New HR Policy Entry</h3>
+              </div>
+              <form id="addPolicyForm">
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="policyTitle">Policy Title</label>
+                    <input type="text" id="policyTitle" class="form-control" placeholder="e.g., Bereavement Leave" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="policyCategory">Category</label>
+                    <select id="policyCategory" class="form-control" required>
+                      <option value="Leave Policy">Leave Policy</option>
+                      <option value="Working Hours">Working Hours</option>
+                      <option value="Code of Conduct">Code of Conduct</option>
+                      <option value="Benefits and Compensation">Benefits and Compensation</option>
+                      <option value="Grievance Redressal">Grievance Redressal</option>
+                      <option value="Performance Review">Performance Review</option>
+                      <option value="General FAQ">General FAQ</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="policyQuestions">Sample Questions (one per line)</label>
+                  <textarea id="policyQuestions" rows="2" class="form-control" placeholder="How many days of bereavement leave?"></textarea>
+                </div>
+                <div class="form-group">
+                  <label for="policyAnswer">Policy Answer</label>
+                  <textarea id="policyAnswer" rows="3" class="form-control" placeholder="Provide clear policy details..." required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Save Policy to Knowledge Base</button>
+              </form>
+              <div id="policyFormStatus" style="margin-top: 10px; font-size: 0.82rem;"></div>
+            </div>
+          </div>
+
+          <!-- Existing Policies -->
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title">HR Policy Knowledge Base (<span id="policyCount">0</span>)</h3>
+              <select id="filterCategory" class="form-control" style="width: auto;">
+                <option value="ALL">All Categories</option>
+                <option value="Leave Policy">Leave Policy</option>
+                <option value="Working Hours">Working Hours</option>
+                <option value="Code of Conduct">Code of Conduct</option>
+                <option value="Benefits and Compensation">Benefits and Compensation</option>
+                <option value="Grievance Redressal">Grievance Redressal</option>
+                <option value="Performance Review">Performance Review</option>
+                <option value="General FAQ">General FAQ</option>
+              </select>
+            </div>
+            <div class="policy-grid" id="policyGrid">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

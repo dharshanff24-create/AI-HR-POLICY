@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI HR Policy Assistant | Data Alcott Systems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body data-page="chat">
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-logo">HR</div>
+        <div class="brand-text">
+          <h1>AI HR Assistant</h1>
+          <span>Task ID: AI-RH-010</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="/" class="nav-link active">
+          <span>💬</span> <span data-i18n="nav_chat">HR Chatbot</span>
+        </a>
+        <a href="/dashboard" class="nav-link">
+          <span>📚</span> <span data-i18n="nav_policies">Policy Hub & Upload</span>
+        </a>
+        <a href="/admin" class="nav-link">
+          <span>📊</span> <span data-i18n="nav_admin">Admin Analytics</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-section-header">
+        <span data-i18n="chat_history">Chat History</span>
+        <button type="button" class="btn-new-chat" id="newChatBtn">+ New</button>
+      </div>
+
+      <div class="history-list" id="historyList">
+        <!-- Populated dynamically from /api/history -->
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="badge-sample">
+          <span>⚠️</span>
+          <span data-i18n="sample_badge">Sample internship policy data only. Not verified real-world company policies.</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="main-content">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+          <div class="topbar-title">
+            <h2 data-i18n="header_title">AI HR Policy Assistant</h2>
+            <p data-i18n="header_subtitle">NLP-powered policy retrieval using NLTK, TF-IDF & Cosine Similarity</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <div class="lang-toggle" role="group" aria-label="Language toggle">
+            <button type="button" class="lang-btn active" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="ta">தமிழ்</button>
+          </div>
+          <button type="button" class="btn-outline" id="clearChatBtn">
+            <span>🗑️</span> <span data-i18n="clear_chat">Clear Chat</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="disclaimer-strip">
+        <span>ℹ️</span>
+        <span data-i18n="disclaimer_text">Sample Internship Policy Data (Data Alcott Systems — AI-RH-010). Uploaded documents are marked unverified.</span>
+      </div>
+
+      <section class="chat-wrapper">
+        <div class="chat-messages" id="chatMessages">
+          <!-- Messages rendered here -->
+        </div>
+
+        <div class="suggestions-bar" id="suggestionsBar">
+          <!-- Suggested question chips -->
+        </div>
+
+        <form class="chat-input-form" id="chatForm">
+          <input
+            type="text"
+            class="chat-input"
+            id="chatInput"
+            placeholder="Ask about leave, working hours, benefits, code of conduct..."
+            autocomplete="off"
+            maxlength="500"
+            required
+          >
+          <button type="submit" class="send-btn" id="sendBtn">
+            <span data-i18n="send_btn">Send</span>
+            <span>➤</span>
+          </button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+{
+  "conversations": [
+    {
+      "id": "conv_4699809b8a",
+      "title": "How many casual leaves do I get?",
+      "created_at": "2026-12-03T00:08:57+05:30",
+      "updated_at": "2026-12-03T00:08:57+05:30",
+      "messages": [
+        {
+          "id": "msg_a47deef3",
+          "interaction_id": "int_2223bf5a73",
+          "sender": "user",
+          "text": "How many casual leaves do I get?",
+          "timestamp": "2026-12-03T00:08:57+05:30"
+        },
+        {
+          "id": "msg_c8e285e0",
+          "interaction_id": "int_2223bf5a73",
+          "sender": "bot",
+          "text": "Employees are entitled to 12 days of Casual Leave per year for personal errands, urgent matters, or short breaks. Casual leave should be applied for in advance whenever possible through the HR portal.",
+          "intent": "leave_policy",
+          "similarity_score": 0.4072,
+          "category": "Leave Policy",
+          "matched_policy_title": "Casual Leave Policy",
+          "source": "sample_internship_policy",
+          "is_fallback": false,
+          "related_policies": [
+            {
+              "id": "faq_general",
+              "title": "General HR Assistant Help & FAQs",
+              "category": "General FAQ",
+              "similarity_score": 0.2215
+            },
+            {
+              "id": "leave_overview",
+              "title": "Annual Leave Entitlement Overview",
+              "category": "Leave Policy",
+              "similarity_score": 0.1974
+            }
+          ],
+          "timestamp": "2026-12-03T00:08:57+05:30"
+        }
+      ]
+    },
+    {
+      "id": "conv_0fdf4ec5d2",
+      "title": "Is basement bike parking free?",
+      "created_at": "2026-12-03T00:06:55+05:30",
+      "updated_at": "2026-12-03T00:06:55+05:30",
+      "messages": [
+        {
+          "id": "msg_ac884c86",
+          "interaction_id": "int_82ead7226c",
+          "sender": "user",
+          "text": "Is basement bike parking free?",
+          "timestamp": "2026-12-03T00:06:55+05:30"
+        },
+        {
+          "id": "msg_e8f13e57",
+          "interaction_id": "int_82ead7226c",
+          "sender": "bot",
+          "text": "Sample Parking Policy: Employees receive free basement bike parking with an ID badge.\n\n[Source: Uploaded document 'parking_policy.txt' — unverified external content]",
+          "intent": "uploaded_document",
+          "similarity_score": 0.5192,
+          "category": "Uploaded Document",
+          "matched_policy_title": "parking_policy.txt (Section 1)",
+          "source": "uploaded_document",
+          "is_fallback": false,
+          "related_policies": [],
+          "timestamp": "2026-12-03T00:06:55+05:30"
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "id": "int_2e6bf0f915",
+      "conversation_id": "conv_7f17cd2700",
+      "timestamp": "2026-12-03T00:06:54+05:30",
+      "language": "en",
+      "user_message": "How many casual leaves do I get?",
+      "bot_reply": "Employees are entitled to 12 days of Casual Leave per year for personal errands, urgent matters, or short breaks. Casual leave should be applied for in advance whenever possible through the HR portal.",
+      "intent": "leave_policy",
+      "intent_confidence": 0.904,
+      "similarity_score": 0.4072,
+      "matched_policy_id": "leave_casual",
+      "matched_policy_title": "Casual Leave Policy",
+      "category": "Leave Policy",
+      "source": "sample_internship_policy",
+      "is_fallback": false
+    },
+    {
+      "id": "int_82ead7226c",
+      "conversation_id": "conv_0fdf4ec5d2",
+      "timestamp": "2026-12-03T00:06:55+05:30",
+      "language": "en",
+      "user_message": "Is basement bike parking free?",
+      "bot_reply": "Sample Parking Policy: Employees receive free basement bike parking with an ID badge.\n\n[Source: Uploaded document 'parking_policy.txt' — unverified external content]",
+      "intent": "uploaded_document",
+      "intent_confidence": 0.0,
+      "similarity_score": 0.5192,
+      "matched_policy_id": "doc_e3f5a980_0",
+      "matched_policy_title": "parking_policy.txt (Section 1)",
+      "category": "Uploaded Document",
+      "source": "uploaded_document",
+      "is_fallback": false
+    },
+    {
+      "id": "int_2223bf5a73",
+      "conversation_id": "conv_4699809b8a",
+      "timestamp": "2026-12-03T00:08:57+05:30",
+      "language": "en",
+      "user_message": "How many casual leaves do I get?",
+      "bot_reply": "Employees are entitled to 12 days of Casual Leave per year for personal errands, urgent matters, or short breaks. Casual leave should be applied for in advance whenever possible through the HR portal.",
+      "intent": "leave_policy",
+      "intent_confidence": 0.904,
+      "similarity_score": 0.4072,
+      "matched_policy_id": "leave_casual",
+      "matched_policy_title": "Casual Leave Policy",
+      "category": "Leave Policy",
+      "source": "sample_internship_policy",
+      "is_fallback": false
+    },
+    {
+      "id": "int_611a4a5ba1",
+      "conversation_id": "conv_9393cfd628",
+      "timestamp": "2026-12-03T00:08:57+05:30",
+      "language": "en",
+      "user_message": "Is basement bike parking free?",
+      "bot_reply": "Sample Parking Policy: Employees receive free basement bike parking with an ID badge.\n\n[Source: Uploaded document 'parking_policy.txt' — unverified external content]",
+      "intent": "uploaded_document",
+      "intent_confidence": 0.0,
+      "similarity_score": 0.5192,
+      "matched_policy_id": "doc_5c65c936_0",
+      "matched_policy_title": "parking_policy.txt (Section 1)",
+      "category": "Uploaded Document",
+      "source": "uploaded_document",
+      "is_fallback": false
+    },
+    {
+      "id": "int_8aa567486d",
+      "conversation_id": "conv_edf7eaf986",
+      "timestamp": "2026-12-03T00:14:20+05:30",
+      "language": "en",
+      "user_message": "How many leaves do I get?",
+      "bot_reply": "Under our sample internship HR policy, full-time employees are entitled to: Casual Leave (12 days/year), Sick Leave (10 days/year), and Earned Leave (15 days/year). Additionally, eligible employees may avail Maternity Leave (180 days) and Paternity Leave (15 days).",
+      "intent": "leave_policy",
+      "intent_confidence": 0.865,
+      "similarity_score": 0.2297,
+      "matched_policy_id": "leave_overview",
+      "matched_policy_title": "Annual Leave Entitlement Overview",
+      "category": "Leave Policy",
+      "source": "sample_internship_policy",
+      "is_fallback": false
+    },
+    {
+      "id": "int_975cb492fe",
+      "conversation_id": "conv_edf7eaf986",
+      "timestamp": "2026-12-03T00:14:25+05:30",
+      "language": "en",
+      "user_message": "What is the WFH policy?",
+      "bot_reply": "Employees may Work From Home (WFH) up to 2 days per week with prior manager approval. Employees working remotely must remain reachable on team communication channels during working hours.",
+      "intent": "working_hours",
+      "intent_confidence": 0.3586,
+      "similarity_score": 0.2371,
+      "matched_policy_id": "working_hours_wfh",
+      "matched_policy_title": "Work From Home (WFH) Policy",
+      "category": "Working Hours",
+      "source": "sample_internship_policy",
+      "is_fallback": false
+    },
+    {
+      "id": "int_0485f6bb7d",
+      "conversation_id": "conv_fd12e5839b",
+      "timestamp": "2026-12-03T00:16:53+05:30",
+      "language": "en",
+      "user_message": "How many leaves do I get?",
+      "bot_reply": "Under our sample internship HR policy, full-time employees are entitled to: Casual Leave (12 days/year), Sick Leave (10 days/year), and Earned Leave (15 days/year). Additionally, eligible employees may avail Maternity Leave (180 days) and Paternity Leave (15 days).",
+      "intent": "leave_policy",
+      "intent_confidence": 0.8651,
+      "similarity_score": 0.2259,
+      "matched_policy_id": "leave_overview",
+      "matched_policy_title": "Annual Leave Entitlement Overview",
+      "category": "Leave Policy",
+      "source": "sample_internship_policy",
+      "is_fallback": false
+    },
+    {
+      "id": "int_e1533dd090",
+      "conversation_id": "conv_fd12e5839b",
+      "timestamp": "2026-12-03T00:16:59+05:30",
+      "language": "en",
+      "user_message": "How do I file a formal grievance?",
+      "bot_reply": "Upon receiving a formal complaint, HR conducts a fair, impartial investigation while maintaining strict confidentiality and non-retaliation. A written resolution is communicated to the concerned parties. If unsatisfied, employees may submit an Appeal to senior HR leadership within the specified review window.",
+      "intent": "grievance_redressal",
+      "intent_confidence": 0.7155,
+      "similarity_score": 0.2431,
+      "matched_policy_id": "grievance_investigation_appeal",
+      "matched_policy_title": "HR Investigation, Resolution, Appeal & Confidentiality",
+      "category": "Grievance Redressal",
+      "source": "sample_internship_policy",
+      "is_fallback": false
+    },
+    {
+      "id": "int_a9a9955bdd",
+      "conversation_id": "conv_fd12e5839b",
+      "timestamp": "2026-12-03T00:17:03+05:30",
+      "language": "en",
+      "user_message": "Tell me about health insurance and PF",
+      "bot_reply": "Employees are covered under comprehensive insurance benefits including Group Health Insurance, Personal Accident Insurance, and Group Term Life Insurance. Coverage details and dependent enrollment options are available through the HR benefits portal.",
+      "intent": "benefits_compensation",
+      "intent_confidence": 0.6183,
+      "similarity_score": 0.3428,
+      "matched_policy_id": "benefits_insurance",
+      "matched_policy_title": "Insurance Benefits (Health, Accident, Life)",
+      "category": "Benefits and Compensation",
+      "source": "sample_internship_policy",
+      "is_fallback": false
+    }
+  ]
+}
